@@ -44,7 +44,7 @@ in the App Store's catalog, is made of it.
 
 This runs the Common Lisp port of the 1990s, revived by Tom Sgouros as [[https://github.com/tsgouros/www-shrdlu][www-shrdlu]], unchanged
 but for fixes kept in [[https://github.com/LispMachineLab/www-shrdlu][LispMachineLab's fork]].  [[https://github.com/LispMachineLab/emacs-cl][Emacs Common Lisp]] runs it, in a batch Emacs
-beside yours; the App Store installs it first, and [[https://github.com/LispMachineLab/lispm-kit][LispM Kit]], with which the window declares each
+beside yours; the App Store installs it first, and [[https://github.com/LispMachineLab/lispm-ui][LispM UI]] (=lispm-kit=), with which the window declares each
 command once: its key, its menu item and, for the main ones, the words of a button.
 [[file:lisp/shrdlu.lisp][lisp/shrdlu.lisp]] loads SHRDLU and makes its hand
 report its moves, which lispm-shrdlu.el draws.
